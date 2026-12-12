@@ -6,6 +6,10 @@ Drive Reader is an Android app that reads your incoming notifications aloud thro
 - Speech uses the phone's own text to speech engine and plays like navigation directions, so music is lowered (ducked) while a message is read.
 - Works on Android 8.0 (API 26) and newer. Built for Android 15 (API 35).
 
+## Download
+
+**[Download DriveReader-debug.apk](https://github.com/arshkasid/drive-reader/raw/main/DriveReader-debug.apk)** (about 20 MB). Open this link on your Android phone, then follow the install steps below.
+
 ## What it does
 
 - **Driving mode**: when on, new notifications are read aloud. Turn it on or off from the app, a home screen widget, the Quick Settings tile, the driving notification, or automatically when the phone connects to your car's Bluetooth.
@@ -25,9 +29,9 @@ Drive Reader is an Android app that reads your incoming notifications aloud thro
 
 ## Install the debug APK on your phone
 
-The ready built file is `DriveReader-debug.apk` in this folder.
+The ready built file is `DriveReader-debug.apk` in the root of this repository.
 
-1. Copy `DriveReader-debug.apk` to the phone: USB cable (copy it to the Download folder), Google Drive, a messaging app you send to yourself, or `adb install DriveReader-debug.apk` if you have Android platform tools.
+1. Download it on the phone with the link above, or copy `DriveReader-debug.apk` to the phone: USB cable (copy it to the Download folder), Google Drive, a messaging app you send to yourself, or `adb install DriveReader-debug.apk` if you have Android platform tools.
 2. On the phone, open the file with the Files app (or tap the download).
 3. Android asks to allow installs from this source. Tap **Settings**, switch on **Allow from this source** for the app you opened the file with (Files, Chrome, Drive...), then go back.
 4. Tap **Install**. Google Play Protect may warn that the app is unknown (it is a self built debug app): choose **Install anyway** if you trust this build.
