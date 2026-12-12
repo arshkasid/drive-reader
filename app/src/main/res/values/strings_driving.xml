@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="driving_channel_name">Driving mode</string>
+    <string name="driving_channel_description">Shows while driving mode is on, with buttons to stop, repeat or pause reading.</string>
+
+    <string name="driving_notification_title_on">Driving mode on</string>
+    <!-- %1$s is a clock time in the user's format, for example 10:45 or 10:45 AM. -->
+    <string name="driving_notification_title_paused">Paused until %1$s</string>
+    <string name="driving_notification_text_idle">Waiting for new messages to read</string>
+    <string name="driving_notification_text_paused">Reading resumes automatically</string>
+
+    <string name="driving_action_stop">Stop reading</string>
+    <string name="driving_action_repeat">Repeat last</string>
+    <!-- %1$d is a number of minutes. -->
+    <string name="driving_action_pause">Pause %1$d min</string>
+    <string name="driving_action_resume">Resume</string>
+    <string name="driving_action_turn_off">Turn off</string>
+
+    <!-- Short labels for the compact buttons of the collapsed notification. -->
+    <string name="driving_action_stop_short">Stop</string>
+    <string name="driving_action_pause_short">Pause</string>
+    <string name="driving_action_turn_off_short">Off</string>
+</resources>

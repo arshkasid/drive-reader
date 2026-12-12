@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview for the status widget on Android 11 and older. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size
+                android:width="250dp"
+                android:height="64dp" />
+            <corners android:radius="20dp" />
+            <solid android:color="@color/widget_preview_background" />
+        </shape>
+    </item>
+    <item
+        android:width="40dp"
+        android:height="40dp"
+        android:gravity="center_vertical|start"
+        android:left="12dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/widget_preview_container" />
+        </shape>
+    </item>
+    <item
+        android:width="24dp"
+        android:height="24dp"
+        android:drawable="@drawable/widget_preview_car"
+        android:gravity="center_vertical|start"
+        android:left="20dp" />
+    <item
+        android:width="90dp"
+        android:height="10dp"
+        android:gravity="start|top"
+        android:left="62dp"
+        android:top="18dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="5dp" />
+            <solid android:color="@color/widget_preview_on_background" />
+        </shape>
+    </item>
+    <item
+        android:width="70dp"
+        android:height="8dp"
+        android:gravity="start|top"
+        android:left="62dp"
+        android:top="36dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="@color/widget_preview_variant" />
+        </shape>
+    </item>
+    <item
+        android:width="32dp"
+        android:height="32dp"
+        android:end="56dp"
+        android:gravity="center_vertical|end">
+        <shape android:shape="oval">
+            <solid android:color="@color/widget_preview_container" />
+        </shape>
+    </item>
+    <item
+        android:width="32dp"
+        android:height="32dp"
+        android:end="14dp"
+        android:gravity="center_vertical|end">
+        <shape android:shape="oval">
+            <solid android:color="@color/widget_preview_container" />
+        </shape>
+    </item>
+</layer-list>

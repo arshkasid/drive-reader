@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drive Reader</string>
+    <string name="notification_listener_label">Drive Reader notification reading</string>
+    <string name="tile_label">Driving mode</string>
+    <string name="widget_toggle_label">Driving mode toggle</string>
+    <string name="widget_status_label">Driving mode status</string>
+    <string name="widget_toggle_description">Turn driving mode on or off with one tap</string>
+    <string name="widget_status_description">Driving mode status, last message read and quick controls</string>
+</resources>

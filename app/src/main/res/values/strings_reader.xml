@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spoken phrases of the notification reader. Keep in sync with Phrases defaults in NotificationFilter.kt. -->
+<resources>
+    <string name="reader_app_fallback">an app</string>
+    <string name="reader_announce" formatted="false">Notification from %1$s</string>
+    <string name="reader_verification_code" formatted="false">%1$s sent a verification code</string>
+    <string name="reader_code_snippet" formatted="false">%1$s. %2$s sent a code snippet</string>
+    <string name="reader_code_snippet_no_title" formatted="false">%1$s sent a code snippet</string>
+    <string name="reader_says" formatted="false">%1$s. %2$s says: %3$s</string>
+    <string name="reader_says_no_title" formatted="false">%1$s says: %2$s</string>
+    <string name="reader_title_only" formatted="false">%1$s. %2$s</string>
+    <string name="reader_link">a link</string>
+    <string name="reader_more">and more</string>
+</resources>

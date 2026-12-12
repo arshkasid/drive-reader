@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="ui_back">Back</string>
+    <string name="ui_cancel">Cancel</string>
+    <string name="ui_allow">Allow</string>
+    <string name="ui_open_settings">Open settings</string>
+    <string name="ui_open_app_info">Open app info</string>
+
+    <!-- Status, shared by Home -->
+    <string name="ui_driving_mode">Driving mode</string>
+    <string name="ui_status_on">Driving mode on</string>
+    <string name="ui_status_off">Off</string>
+    <string name="ui_status_paused_until">Paused until %1$s</string>
+    <string name="ui_driving_mode_hint_on">New messages are read aloud.</string>
+    <string name="ui_driving_mode_hint_off">Tap to start reading messages aloud.</string>
+
+    <!-- Home -->
+    <string name="ui_home_access_banner_title">Notification access is off</string>
+    <string name="ui_home_access_banner_text">Drive Reader cannot read anything until you allow notification access.</string>
+    <string name="ui_home_access_banner_action">Set up</string>
+    <string name="ui_home_notif_banner_title">Notifications are blocked</string>
+    <string name="ui_home_notif_banner_text">The driving mode notification with Stop, Repeat and Pause buttons cannot be shown.</string>
+    <string name="ui_home_pause">Pause %1$d min</string>
+    <string name="ui_home_resume">Resume reading</string>
+    <string name="ui_last_message">Last message read</string>
+    <string name="ui_last_message_none">Nothing read yet</string>
+    <string name="ui_test_voice">Test voice</string>
+    <string name="ui_test_voice_text">This is Drive Reader. Your messages will sound like this while you drive.</string>
+    <string name="ui_home_apps_subtitle">Choose which apps are read, announced or muted</string>
+    <string name="ui_home_settings_subtitle">Message length, voice speed, car Bluetooth</string>
+    <string name="ui_home_setup_subtitle">Check permissions and access</string>
+
+    <!-- Setup -->
+    <string name="ui_setup_title">Setup</string>
+    <string name="ui_setup_intro">A few steps so Drive Reader can read your notifications aloud. Everything stays on this phone.</string>
+    <string name="ui_step_done">Done</string>
+    <string name="ui_step_needed">Needed</string>
+    <string name="ui_step_optional">Optional</string>
+    <string name="ui_setup_access_title">Notification access</string>
+    <string name="ui_setup_access_text">Lets Drive Reader see incoming notifications so it can read them. Find Drive Reader in the list and switch it on.</string>
+    <string name="ui_setup_access_action">Open settings</string>
+    <string name="ui_setup_access_restricted_hint">Switch greyed out? Open App info, tap the menu in the top corner, choose \"Allow restricted settings\", then try again.</string>
+    <string name="ui_setup_notif_title">Show notifications</string>
+    <string name="ui_setup_notif_text">Shows an ongoing notification while driving mode is on, with buttons to stop, repeat or pause reading.</string>
+    <string name="ui_setup_bt_title">Nearby devices (Bluetooth)</string>
+    <string name="ui_setup_bt_text">Lets Drive Reader notice when your phone connects to your car, so driving mode can start and stop by itself.</string>
+    <string name="ui_setup_bt_text_legacy">Car Bluetooth detection works without an extra permission on this Android version.</string>
+    <string name="ui_setup_battery_title">Battery optimization</string>
+    <string name="ui_setup_battery_text">Some phones stop apps in the background. If reading stops after a while, set Drive Reader to \"Not optimized\" or \"Unrestricted\" in the list that opens.</string>
+    <string name="ui_setup_done">Done</string>
+    <string name="ui_setup_later">Continue for now</string>
+    <string name="ui_setup_later_hint">Nothing is read until notification access is on. You can come back here from the home screen.</string>
+
+    <!-- Apps -->
+    <string name="ui_apps_title">Apps</string>
+    <string name="ui_apps_intro">Read: says who sent it and what it says. Announce: only says which app it came from. Mute: stays silent.</string>
+    <string name="ui_apps_search">Search apps</string>
+    <string name="ui_apps_search_clear">Clear search</string>
+    <string name="ui_apps_none">No apps found</string>
+    <string name="ui_apps_no_match">No apps match your search</string>
+    <string name="ui_apps_mode_description">%1$s for %2$s</string>
+    <string name="ui_mode_read">Read</string>
+    <string name="ui_mode_announce">Announce</string>
+    <string name="ui_mode_mute">Mute</string>
+
+    <!-- Settings -->
+    <string name="ui_settings_title">Settings</string>
+    <string name="ui_section_reading">Reading</string>
+    <string name="ui_section_voice">Voice</string>
+    <string name="ui_section_car">Car</string>
+    <string name="ui_section_apps_access">Apps and access</string>
+    <string name="ui_max_length">Message length</string>
+    <plurals name="ui_max_length_text">
+        <item quantity="one">Longer messages are cut after about %1$d character.</item>
+        <item quantity="other">Longer messages are cut after about %1$d characters.</item>
+    </plurals>
+    <string name="ui_length_short">Short</string>
+    <string name="ui_length_medium">Medium</string>
+    <string name="ui_length_long">Long</string>
+    <string name="ui_code_messages">Messages with code</string>
+    <string name="ui_code_messages_text">For messages that look like program code</string>
+    <string name="ui_code_say_snippet">Say \"sent a code snippet\"</string>
+    <string name="ui_code_read_anyway">Read anyway</string>
+    <string name="ui_hide_codes">Hide verification codes</string>
+    <string name="ui_hide_codes_text">Says \"sent a verification code\" instead of reading one time codes aloud</string>
+    <string name="ui_only_headphones">Only with headphones or car audio</string>
+    <string name="ui_only_headphones_text">Stay silent when sound would come from the phone speaker</string>
+    <string name="ui_speed">Speech speed</string>
+    <string name="ui_speed_value">%1$.1fx</string>
+    <string name="ui_speed_slow">Slower</string>
+    <string name="ui_speed_fast">Faster</string>
+    <string name="ui_speed_preview">Preview</string>
+    <string name="ui_speed_preview_text">This is how fast your messages will be read.</string>
+    <string name="ui_car_device">Car Bluetooth</string>
+    <string name="ui_car_device_none">No car chosen</string>
+    <string name="ui_auto_start">Start with the car</string>
+    <string name="ui_auto_start_text">Turns driving mode on when the phone connects to your car, and off when it disconnects</string>
+    <string name="ui_auto_start_text_no_car">Choose your car above to use this</string>
+    <string name="ui_notification_access">Notification access</string>
+    <string name="ui_notification_access_on">Allowed</string>
+    <string name="ui_notification_access_off">Not allowed: nothing can be read</string>
+
+    <!-- Car picker -->
+    <string name="ui_car_picker_title">Choose your car</string>
+    <string name="ui_car_none">No car</string>
+    <string name="ui_car_picker_permission">To list your paired devices, Drive Reader needs the Nearby devices permission.</string>
+    <string name="ui_car_picker_bt_off">Bluetooth is off. Turn it on to see your paired devices.</string>
+    <string name="ui_car_picker_open_bt">Bluetooth settings</string>
+    <string name="ui_car_picker_empty">No paired devices. Pair your phone with your car first.</string>
+    <string name="ui_car_picker_unsupported">This phone has no Bluetooth.</string>
+    <string name="ui_tts_unavailable">Text to speech is not available. Install or enable a speech engine in the system settings (Text-to-speech output).</string>
+</resources>

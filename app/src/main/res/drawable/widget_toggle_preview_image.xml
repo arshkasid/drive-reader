@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget picker preview for the toggle widget on Android 11 and older. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <size
+                android:width="72dp"
+                android:height="72dp" />
+            <corners android:radius="20dp" />
+            <solid android:color="@color/widget_preview_container" />
+        </shape>
+    </item>
+    <item
+        android:width="36dp"
+        android:height="36dp"
+        android:drawable="@drawable/widget_preview_car"
+        android:gravity="center" />
+</layer-list>

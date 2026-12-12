@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colors for the widget picker previews (the live widgets use GlanceTheme). Light theme. -->
+<resources>
+    <color name="widget_preview_background">#FFE6F0F5</color>
+    <color name="widget_preview_on_background">#FF171C1F</color>
+    <color name="widget_preview_variant">#FF40484C</color>
+    <color name="widget_preview_container">#FFBBE9FF</color>
+    <color name="widget_preview_on_container">#FF001F29</color>
+</resources>

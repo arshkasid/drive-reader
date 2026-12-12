@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Status line shared by the widgets and the Quick Settings tile. -->
+    <string name="widget_status_on">Driving mode on</string>
+    <string name="widget_status_off">Off</string>
+    <!-- %1$s is a clock time in the user's format, for example 10:45 or 10:45 AM. -->
+    <string name="widget_status_paused">Paused until %1$s</string>
+
+    <!-- Second line of the status widget when nothing has been read yet. -->
+    <string name="widget_hint_on">Waiting for new messages</string>
+    <string name="widget_hint_paused">Reading resumes automatically</string>
+    <string name="widget_hint_off">Turn on to hear your messages</string>
+
+    <!-- Short state label under the icon of the 1x1 toggle widget. -->
+    <string name="widget_toggle_state_on">On</string>
+    <string name="widget_toggle_state_off">Off</string>
+    <string name="widget_toggle_state_paused">Paused</string>
+
+    <!-- Status widget button labels (large size) and spoken descriptions. -->
+    <string name="widget_action_stop">Stop</string>
+    <string name="widget_action_pause">Pause</string>
+    <string name="widget_action_resume">Resume</string>
+    <string name="widget_action_turn_on">Turn on</string>
+    <string name="widget_action_turn_off">Off</string>
+
+    <string name="widget_cd_stop">Stop reading</string>
+    <!-- %1$d is a number of minutes. -->
+    <plurals name="widget_cd_pause">
+        <item quantity="one">Pause reading for %1$d minute</item>
+        <item quantity="other">Pause reading for %1$d minutes</item>
+    </plurals>
+    <string name="widget_cd_resume">Resume reading</string>
+    <string name="widget_cd_turn_on">Turn driving mode on</string>
+    <string name="widget_cd_turn_off">Turn driving mode off</string>
+    <string name="widget_cd_open_app">Open Drive Reader</string>
+    <!-- %1$s is the current status, for example "Driving mode on". -->
+    <string name="widget_cd_toggle">Drive Reader, %1$s. Double tap to switch driving mode.</string>
+
+    <!-- Quick Settings tile subtitle (Android 10+) and state description (Android 11+). -->
+    <string name="tile_subtitle_on">On</string>
+    <string name="tile_subtitle_off">Off</string>
+    <!-- %1$s is a clock time in the user's format, for example 10:45 or 10:45 AM. -->
+    <string name="tile_subtitle_paused">Paused until %1$s</string>
+
+    <!-- Sample content for the widget picker previews. -->
+    <string name="widget_preview_message">Messages. Anna says: On my way, see you in ten minutes.</string>
+</resources>
